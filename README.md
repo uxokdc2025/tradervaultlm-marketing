@@ -23,3 +23,4 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=
 ## Brand
 
 Two-surface rule: marketing = Cream + Unna; product = White + Jakarta. See `_global/trading/tradervault-lm/03-brand-system.md`.
+# tradervaultlm-marketing
